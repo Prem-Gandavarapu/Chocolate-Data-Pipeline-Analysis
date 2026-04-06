@@ -1,0 +1,639 @@
+[
+    {
+        "id": "3046920029759",
+        "name": "Lindt Excellence 90% Cocoa Super Dark",
+        "brand": "Lindt,Lindt EXCELLENCE",
+        "category": "Snacks, Sweet snacks, Cocoa and its products, Chocolates, Dark chocolates, Dark chocolate bar, Botanas, Cacao y sus productos, Chocolates negros, Chocolates negros extra finos, Snacks dulces, en:extra-fine-dark-chocolates",
+        "image_url": "https://images.openfoodfacts.org/images/products/304/692/002/9759/front_en.527.400.jpg"
+    },
+    {
+        "id": "6111031005064",
+        "name": "Tonik",
+        "brand": "tonik",
+        "category": "Snacks,Sweet snacks,Biscuits and cakes,Biscuits and crackers,Biscuits,Wafers,Chocolate biscuits,Stuffed wafers,Chocolate stuffed wafers",
+        "image_url": "https://images.openfoodfacts.org/images/products/611/103/100/5064/front_fr.56.400.jpg"
+    },
+    {
+        "id": "3229820100234",
+        "name": "Fourrés Chocolat Noir",
+        "brand": "Bjorg",
+        "category": "Snacks, Sweet snacks, Biscuits and cakes, Biscuits and crackers, Biscuits, Chocolate biscuits, Filled biscuits, Dark chocolate biscuits, Sandwich biscuits",
+        "image_url": "https://images.openfoodfacts.org/images/products/322/982/010/0234/front_fr.246.400.jpg"
+    },
+    {
+        "id": "3608580065340",
+        "name": "Pâte à tartiner noisettes et cacao",
+        "brand": "Bonne Maman",
+        "category": "Breakfasts,Spreads,Sweet spreads,fr:Pâtes à tartiner,Hazelnut spreads,Chocolate spreads,Cocoa and hazelnuts spreads",
+        "image_url": "https://images.openfoodfacts.org/images/products/360/858/006/5340/front_en.50.400.jpg"
+    },
+    {
+        "id": "20995553",
+        "name": "Шоколад 85% какаова маса",
+        "brand": "J. D. GROSS",
+        "category": "Snacks,Sweet snacks,Cocoa and its products,Chocolates,Dark chocolates",
+        "image_url": "https://images.openfoodfacts.org/images/products/000/002/099/5553/front_en.314.400.jpg"
+    },
+    {
+        "id": "3229820794525",
+        "name": "Avoine chocolat",
+        "brand": "Bjorg",
+        "category": "Snacks,Sweet snacks,Biscuits and cakes,Biscuits and crackers,Biscuits,Chocolate biscuits,Oatmeal biscuits",
+        "image_url": "https://images.openfoodfacts.org/images/products/322/982/079/4525/front_fr.142.400.jpg"
+    },
+    {
+        "id": "80176800",
+        "name": "Nutella",
+        "brand": "nutella,Ferrero",
+        "category": "Botanas,Desayunos,Untables,Untables dulces,fr:Pâtes à tartiner,Cremas a base de avellanas,Cremas de chocolate,Cremas de cacao y avellanas",
+        "image_url": "https://images.openfoodfacts.org/images/products/000/008/017/6800/front_en.273.400.jpg"
+    },
+    {
+        "id": "3175680011534",
+        "name": "Biscuit lait chocolat",
+        "brand": "Gerblé,Gerblé Vitalité,Nutrition & Santé",
+        "category": "Snacks,Sweet snacks,Biscuits and cakes,Biscuits and crackers,Biscuits,Chocolate biscuits",
+        "image_url": "https://images.openfoodfacts.org/images/products/317/568/001/1534/front_fr.186.400.jpg"
+    },
+    {
+        "id": "8425197712024",
+        "name": "Chocolate con leche y almendras",
+        "brand": "Maruja",
+        "category": "Snacks, Sweet snacks, Cocoa and its products, Confectioneries, Chocolate candies, Chocolates, Compound chocolates, Food, en:chocolates-with-almonds",
+        "image_url": "https://images.openfoodfacts.org/images/products/842/519/771/2024/front_en.60.400.jpg"
+    },
+    {
+        "id": "3175681105423",
+        "name": "Cookie cacao pépites Sans Sucre",
+        "brand": "Gerblé",
+        "category": "Snacks,Sweet snacks,Biscuits and cakes,Biscuits and crackers,Biscuits,Chocolate biscuits",
+        "image_url": "https://images.openfoodfacts.org/images/products/317/568/110/5423/front_fr.135.400.jpg"
+    },
+    {
+        "id": "3046920028363",
+        "name": "Excellence 85% Cacao Rich Dark",
+        "brand": "Lindt Excellence",
+        "category": "Lanches comida,Lanches doces,Cacau e derivados,Chocolates,Chocolates amargos,en:Dark chocolate bar with more than 70% cocoa,en:Extra fine dark chocolates",
+        "image_url": "https://images.openfoodfacts.org/images/products/304/692/002/8363/front_en.432.400.jpg"
+    },
+    {
+        "id": "20022464",
+        "name": "EXTRA DARK 74% COCOA",
+        "brand": "fin CARRÉ",
+        "category": "Snacks,Sweet snacks,Cocoa and its products,Chocolates,Dark chocolates,Extra fine dark chocolates,Cacao-et-derives",
+        "image_url": "https://images.openfoodfacts.org/images/products/000/002/002/2464/front_en.301.400.jpg"
+    },
+    {
+        "id": "7613035040823",
+        "name": "Nestlé dessert Noir",
+        "brand": "Nestlé",
+        "category": "Snacks, Desserts, Sweet snacks, Cocoa and its products, Chocolates, Dark chocolates, Dark chocolate bar, Dark chocolate bar for cooking with more than 40% cocoa",
+        "image_url": "https://images.openfoodfacts.org/images/products/761/303/504/0823/front_en.357.400.jpg"
+    },
+    {
+        "id": "3046920010047",
+        "name": "Excellence Noir Corsé 78% Cacao",
+        "brand": "Lindt",
+        "category": "Snacks,Sweet snacks,Cocoa and its products,Chocolates,Dark chocolates,Dark chocolate bar with more than 70% cocoa",
+        "image_url": "https://images.openfoodfacts.org/images/products/304/692/001/0047/front_en.260.400.jpg"
+    },
+    {
+        "id": "16256163",
+        "name": "Poulain",
+        "brand": "Poulain",
+        "category": "Breakfasts,Spreads,Sweet spreads,fr:Pâtes à tartiner,Hazelnut spreads,Chocolate spreads",
+        "image_url": "https://images.openfoodfacts.org/images/products/000/001/625/6163/front_fr.85.400.jpg"
+    },
+    {
+        "id": "3229820769165",
+        "name": "Muesli avoine chocolat bio",
+        "brand": "Bjorg",
+        "category": "Plant-based foods and beverages,Plant-based foods,Breakfasts,Cereals and potatoes,Cereals and their products,Breakfast cereals,Chocolate cereals,Mueslis,Mueslis with chocolate",
+        "image_url": "https://images.openfoodfacts.org/images/products/322/982/076/9165/front_en.148.400.jpg"
+    },
+    {
+        "id": "3251490307002",
+        "name": "Goûter pépites de chocolat",
+        "brand": "Gerblé",
+        "category": "Snacks,Sweet snacks,Biscuits and cakes,Biscuits and crackers,Biscuits,Chocolate biscuits,fr:Biscuit aux céréales et pépites de chocolat",
+        "image_url": "https://images.openfoodfacts.org/images/products/325/149/030/7002/front_fr.120.400.jpg"
+    },
+    {
+        "id": "3168930010906",
+        "name": "Cruesli Chocolat noir",
+        "brand": "Quaker",
+        "category": "Alimentos y bebidas de origen vegetal,Alimentos de origen vegetal,Desayunos,Cereales y patatas,Cereales y derivados,Cereales para el desayuno,Cereales de chocolate,en:Breakfast cereals rich in fibre,en:Crunchy cereal clusters,en:Cereal clusters with chocolate",
+        "image_url": "https://images.openfoodfacts.org/images/products/316/893/001/0906/front_en.99.400.jpg"
+    },
+    {
+        "id": "59032823",
+        "name": "nutella",
+        "brand": "Ferrero,Nutellagg",
+        "category": "Breakfasts,Spreads,Sweet spreads,Spreadable fats,fr:Pâtes à tartiner,Hazelnut spreads,Chocolate spreads,Cocoa and hazelnuts spreads,Confectionary based spreads,Creme-para-barrar-de-avelã,Creme-para-barrar-de-avelã-e-cacau,Pequenos-alomoços",
+        "image_url": "https://images.openfoodfacts.org/images/products/000/005/903/2823/front_fr.280.400.jpg"
+    },
+    {
+        "id": "3046920028004",
+        "name": "Extra fine dark chocolate",
+        "brand": "Lindt & Sprüngli",
+        "category": "Snacks,Sweet snacks,Cocoa and its products,Chocolates,Dark chocolates,Dark chocolate bar with more than 70% cocoa,Extra fine dark chocolates",
+        "image_url": "https://images.openfoodfacts.org/images/products/304/692/002/8004/front_en.435.400.jpg"
+    },
+    {
+        "id": "3061990143365",
+        "name": "Goût chocolat",
+        "brand": "BN",
+        "category": "Snacks,Sweet snacks,Biscuits and cakes,Biscuits,Chocolate biscuits,Filled biscuits",
+        "image_url": "https://images.openfoodfacts.org/images/products/306/199/014/3365/front_en.95.400.jpg"
+    },
+    {
+        "id": "3046920028721",
+        "name": "99% Cocoa / Cacao",
+        "brand": "Lindt Excellence",
+        "category": "Snacks,Sweet snacks,Cocoa and its products,Chocolates,Dark chocolates,Dark chocolate bar with more than 70% cocoa",
+        "image_url": "https://images.openfoodfacts.org/images/products/304/692/002/8721/front_en.295.400.jpg"
+    },
+    {
+        "id": "8052575090292",
+        "name": "Nocciolata - Pâte à tartiner au cacao et noisettes",
+        "brand": "RIGONI DI ASIAGO BIO",
+        "category": "Breakfasts,Spreads,Sweet spreads,fr:Pâtes à tartiner,Hazelnut spreads,Chocolate spreads,Cocoa and hazelnuts spreads",
+        "image_url": "https://images.openfoodfacts.org/images/products/805/257/509/0292/front_en.34.400.jpg"
+    },
+    {
+        "id": "8410076601148",
+        "name": "Crunchy Avoine & Chocolat Noir x 5 x 2 barres de 21 g",
+        "brand": "General Mills,Nature Valley",
+        "category": "Snacks,Sweet snacks,Bars,Cereal bars,Chocolate cereal bars",
+        "image_url": "https://images.openfoodfacts.org/images/products/841/007/660/1148/front_fr.74.400.jpg"
+    },
+    {
+        "id": "3700214611548",
+        "name": "Noir equitable 85% Pérou",
+        "brand": "Alter Eco",
+        "category": "Snacks,Sweet snacks,Cocoa and its products,Chocolates,Dark chocolates,Dark chocolate bar",
+        "image_url": "https://images.openfoodfacts.org/images/products/370/021/461/1548/front_fr.170.400.jpg"
+    },
+    {
+        "id": "80052760",
+        "name": "Kinder Bueno",
+        "brand": "Kinder",
+        "category": "Candy chocolate bars",
+        "image_url": "https://images.openfoodfacts.org/images/products/000/008/005/2760/front_en.503.400.jpg"
+    },
+    {
+        "id": "8000500179864",
+        "name": "Nutella",
+        "brand": "Ferrero,Nutella",
+        "category": "Breakfasts,Spreads,Sweet spreads,fr:Pâtes à tartiner,Hazelnut spreads,Chocolate spreads,Cocoa and hazelnuts spreads",
+        "image_url": "https://images.openfoodfacts.org/images/products/800/050/017/9864/front_en.178.400.jpg"
+    },
+    {
+        "id": "3033710065783",
+        "name": "Le Choco",
+        "brand": "Nestlé, Le chocolat",
+        "category": "Beverages, Breakfasts, Cocoa and its products, Hot beverages, Cocoa and chocolate powders, Instant beverages, Non-alcoholic beverages, Cocoa powders, Chocolate-powders, Cocoa powder for beverages with sugar, en:instant-chocolate-powders",
+        "image_url": "https://images.openfoodfacts.org/images/products/303/371/006/5783/front_fr.273.400.jpg"
+    },
+    {
+        "id": "3760091722508",
+        "name": "Chocolat noir 85% Madagascar",
+        "brand": "Ethiquable",
+        "category": "Snacks,Sweet snacks,Cocoa and its products,Chocolates,Dark chocolates",
+        "image_url": "https://images.openfoodfacts.org/images/products/376/009/172/2508/front_fr.105.400.jpg"
+    },
+    {
+        "id": "5010477348395",
+        "name": "Country Crisp - Chocolat noir 70% cacao",
+        "brand": "Jordans",
+        "category": "Plant-based foods and beverages,Plant-based foods,Breakfasts,Cereals and potatoes,Cereals and their products,Breakfast cereals,Chocolate cereals,Breakfast cereals rich in fibre,Crunchy cereal clusters,Cereal clusters with chocolate",
+        "image_url": "https://images.openfoodfacts.org/images/products/501/047/734/8395/front_en.150.400.jpg"
+    },
+    {
+        "id": "20713713",
+        "name": "Chocolat noir Equateur Bio",
+        "brand": "J.D. Gross",
+        "category": "Plant-based foods and beverages,Plant-based foods,Snacks,Fats,Sweet snacks,Cocoa and its products,Vegetable fats,Chocolates,Dark chocolates",
+        "image_url": "https://images.openfoodfacts.org/images/products/000/002/071/3713/front_fr.126.400.jpg"
+    },
+    {
+        "id": "7622210713889",
+        "name": "Belvita Original Petit-Déjeuner miel et pépites de chocolat",
+        "brand": "LU",
+        "category": "Snacks,Sweet snacks,Biscuits and cakes,Biscuits and crackers,Biscuits,Chocolate biscuits",
+        "image_url": "https://images.openfoodfacts.org/images/products/762/221/071/3889/front_fr.208.400.jpg"
+    },
+    {
+        "id": "3046920021043",
+        "name": "Noir intense dessert 70%",
+        "brand": "Lindt",
+        "category": "Snacks,Sweet snacks,Cocoa and its products,Chocolates,Dark chocolates,Dark chocolate bar with more than 70% cocoa,Dark chocolate bars for cooking",
+        "image_url": "https://images.openfoodfacts.org/images/products/304/692/002/1043/front_en.37.400.jpg"
+    },
+    {
+        "id": "3229820798110",
+        "name": "Granola Chocolat",
+        "brand": "Bjorg",
+        "category": "Plant-based foods and beverages,Plant-based foods,Breakfasts,Cereals and potatoes,Cereals and their products,Breakfast cereals,Chocolate cereals,Mueslis,Mueslis with chocolate",
+        "image_url": "https://images.openfoodfacts.org/images/products/322/982/079/8110/front_fr.124.400.jpg"
+    },
+    {
+        "id": "6111017007013",
+        "name": "Caobel",
+        "brand": "Aiguebelle",
+        "category": "Beverages, Cocoa and its products, Cocoa and chocolate powders, Instant beverages, Chocolate-powders, en:instant-chocolate-powders",
+        "image_url": "https://images.openfoodfacts.org/images/products/611/101/700/7013/front_en.5.400.jpg"
+    },
+    {
+        "id": "3661344288690",
+        "name": "Crèmeuh chocolat",
+        "brand": "Les 2 vaches",
+        "category": "Dairies, Desserts, Dairy desserts, Entremets - mousses and creamy puddings, Chocolate desserts, Creamy puddings, Chocolate creamy puddings, Refrigerated chocolate creamy puddings, fr:Crème chocolat, en:fermented-dairy-desserts",
+        "image_url": "https://images.openfoodfacts.org/images/products/366/134/428/8690/front_fr.104.400.jpg"
+    },
+    {
+        "id": "7613287431943",
+        "name": "Nesquik Cocoa",
+        "brand": "Nestlé",
+        "category": "Beverages and beverages preparations,Cocoa and its products,Beverage preparations,Cocoa and chocolate powders,Instant beverages,Instant chocolate powders",
+        "image_url": "https://images.openfoodfacts.org/images/products/761/328/743/1943/front_fr.10.400.jpg"
+    },
+    {
+        "id": "7613035530799",
+        "name": "NESQUIK Moins de Sucres",
+        "brand": "Nestlé,Nesquik",
+        "category": "Beverages and beverages preparations,Cocoa and its products,Beverage preparations,Cocoa and chocolate powders,Instant beverages,Cocoa powders,Instant chocolate powders,Boissons-et-préparations-de-boissons,Boissons-instantanées,Cacao-et-dérivés,Cacaos-en-poudre,Cacaos-et-chocolats-en-poudre,Préparations-pour-boissons",
+        "image_url": "https://images.openfoodfacts.org/images/products/761/303/553/0799/front_en.199.400.jpg"
+    },
+    {
+        "id": "3046920029681",
+        "name": "Excellence Noir Délicat Doux 85% Cacao",
+        "brand": "Lindt",
+        "category": "Snacks,Sweet snacks,Cocoa and its products,Chocolates,Dark chocolates,Extra fine dark chocolates,Dark chocolate bar with more than 70% cocoa",
+        "image_url": "https://images.openfoodfacts.org/images/products/304/692/002/9681/front_en.132.400.jpg"
+    },
+    {
+        "id": "3664346312936",
+        "name": "Pâte à tartiner",
+        "brand": "Poulain",
+        "category": "Breakfasts,Spreads,Sweet spreads,fr:Pâtes à tartiner,Hazelnut spreads,Chocolate spreads,Cocoa and hazelnuts spreads",
+        "image_url": "https://images.openfoodfacts.org/images/products/366/434/631/2936/front_fr.121.400.jpg"
+    },
+    {
+        "id": "4056489471264",
+        "name": "Edelbitter Mild 90%",
+        "brand": "J. D. GROSS",
+        "category": "Snacks,Sweet snacks,Cocoa and its products,Chocolates,Dark chocolates,fr:Chocolat noir 90 %",
+        "image_url": "https://images.openfoodfacts.org/images/products/405/648/947/1264/front_en.122.400.jpg"
+    },
+    {
+        "id": "3046920016377",
+        "name": "LINDT EXCELLENCE 100% COCOA",
+        "brand": "Lindt",
+        "category": "Snacks,Sweet snacks,Cocoa and its products,Chocolates,Dark chocolates",
+        "image_url": "https://images.openfoodfacts.org/images/products/304/692/001/6377/front_en.152.400.jpg"
+    },
+    {
+        "id": "7622210995063",
+        "name": "180G LT NOISETTE COTE D OR",
+        "brand": "Côte d'Or",
+        "category": "Snacks,Sweet snacks,Cocoa and its products,Chocolates,Milk chocolates,Chocolates with hazelnuts,Milk chocolates with hazelnuts",
+        "image_url": "https://images.openfoodfacts.org/images/products/762/221/099/5063/front_fr.196.400.jpg"
+    },
+    {
+        "id": "8410076610621",
+        "name": "Sweet & Salty Nut chocolat noir et mélange de noix, 5 barres de 30 g",
+        "brand": "General Mills France,Nature valley",
+        "category": "Snacks,Sweet snacks,Bars,Cereal bars,Cereal bars with nuts,Chocolate cereal bars,Cereal bars with almonds,Cereal-bar-with-almonds-or-hazelnuts,fr:Barres de cé,fr:Barres de céréales à la cacahuète",
+        "image_url": "https://images.openfoodfacts.org/images/products/841/007/661/0621/front_en.83.400.jpg"
+    },
+    {
+        "id": "3175681077324",
+        "name": "Biscuit chocolat saveur amande",
+        "brand": "Gerblé",
+        "category": "Snacks,Sweet snacks,Biscuits and cakes,Biscuits and crackers,Biscuits,Chocolate biscuits",
+        "image_url": "https://images.openfoodfacts.org/images/products/317/568/107/7324/front_fr.110.400.jpg"
+    },
+    {
+        "id": "3229820786605",
+        "name": "Crousti' Avoine Chocolat",
+        "brand": "Bjorg",
+        "category": "Plant-based foods and beverages,Plant-based foods,Breakfasts,Cereals and potatoes,Cereals and their products,Breakfast cereals,Chocolate cereals,Mueslis,Mueslis with chocolate,Crunchy cereal clusters,Cereal clusters with chocolate",
+        "image_url": "https://images.openfoodfacts.org/images/products/322/982/078/6605/front_fr.259.400.jpg"
+    },
+    {
+        "id": "7622210421968",
+        "name": "Véritable Petit Écolier Chocolat au Lait",
+        "brand": "Mondelez International",
+        "category": "Snacks,Sweet snacks,Biscuits and cakes,Biscuits and crackers,Biscuits,Chocolate biscuits,Milk chocolate biscuits,Biscuit with a chocolate bar covering,Biscuit with a milk chocolate bar covering",
+        "image_url": "https://images.openfoodfacts.org/images/products/762/221/042/1968/front_fr.146.400.jpg"
+    },
+    {
+        "id": "8000500082379",
+        "name": "nutella",
+        "brand": "nutella",
+        "category": "Breakfasts,Spreads,Festive foods,Sweet spreads,Christmas foods and drinks,fr:Pâtes à tartiner,Hazelnut spreads,Chocolate spreads,Cocoa and hazelnuts spreads",
+        "image_url": "https://images.openfoodfacts.org/images/products/800/050/008/2379/front_en.167.400.jpg"
+    },
+    {
+        "id": "3660140948258",
+        "name": "Savane",
+        "brand": "Brossard",
+        "category": "Snacks,Desserts,Sweet snacks,Biscuits and cakes,Cakes,Chocolate soft cake,Marble cakes,Gateaux,Gateaux-au-chocolat,Gateaux-marbres",
+        "image_url": "https://images.openfoodfacts.org/images/products/366/014/094/8258/front_en.74.400.jpg"
+    },
+    {
+        "id": "3270190127765",
+        "name": "Chocolate negro",
+        "brand": "Carrefour BIO, Carrefour",
+        "category": "Snacks,Snacks sucrés,Cacao et dérivés,Chocolats,Chocolats noirs,Chocolats noirs extra fin,es:Tabletas de chocolate negro",
+        "image_url": "https://images.openfoodfacts.org/images/products/327/019/012/7765/front_en.168.400.jpg"
+    },
+    {
+        "id": "7622210204424",
+        "name": "Príncipe crema de chocolate",
+        "brand": "LU,Mondelēz",
+        "category": "Botanas,Snacks dulces,Galletas y pasteles,en:Biscuits and crackers,Galletas,Galletas de chocolate,Galletas rellenas",
+        "image_url": "https://images.openfoodfacts.org/images/products/762/221/020/4424/front_en.68.400.jpg"
+    },
+    {
+        "id": "8410109121551",
+        "name": "Cacao puro desgrasado en polvo",
+        "brand": "la Chocolatera",
+        "category": "Cacao y sus productos,Cacaos y chocolates en polvo,Cacaos en polvo",
+        "image_url": "https://images.openfoodfacts.org/images/products/841/010/912/1551/front_en.38.400.jpg"
+    },
+    {
+        "id": "5410041010800",
+        "name": "Petit écolier chocolat noir pur beurre de cacao",
+        "brand": "LU",
+        "category": "Snacks,Zoete snacks,Koekjes en cakes,Biscuits en crackers,Koekjes,Chocolade koekjes,Pure chocoladebiscuits,en:Biscuit with a chocolate bar covering,en:Biscuit with a dark chocolate bar covering",
+        "image_url": "https://images.openfoodfacts.org/images/products/541/004/101/0800/front_fr.266.400.jpg"
+    },
+    {
+        "id": "8410376009415",
+        "name": "Chip Choco Zero Sin Azúcares",
+        "brand": "gullón zero",
+        "category": "Botanas,Snacks dulces,Galletas y pasteles,en:Biscuits and crackers,Galletas,Galletas de chocolate",
+        "image_url": "https://images.openfoodfacts.org/images/products/841/037/600/9415/front_es.189.400.jpg"
+    },
+    {
+        "id": "3664346315371",
+        "name": "Grand Arôme moins de sucre",
+        "brand": "Poulain",
+        "category": "Beverages and beverages preparations,Beverages,Cocoa and its products,Beverage preparations,Cocoa and chocolate powders,Instant beverages,Instant chocolate powders",
+        "image_url": "https://images.openfoodfacts.org/images/products/366/434/631/5371/front_en.75.400.jpg"
+    },
+    {
+        "id": "3770008009653",
+        "name": "La pâte à tartiner cacao noisette",
+        "brand": "Funkie",
+        "category": "Breakfasts,Spreads,Sweet spreads,fr:Pâtes à tartiner,Hazelnut spreads,Chocolate spreads,Cocoa and hazelnuts spreads",
+        "image_url": "https://images.openfoodfacts.org/images/products/377/000/800/9653/front_fr.124.400.jpg"
+    },
+    {
+        "id": "3278690085646",
+        "name": "Emprésuré chocolat intense",
+        "brand": "Malo",
+        "category": "Dairies,Desserts,Dairy desserts,Chocolate desserts,Junkets,Chocolate junkets",
+        "image_url": "https://images.openfoodfacts.org/images/products/327/869/008/5646/front_fr.124.400.jpg"
+    },
+    {
+        "id": "7622400013935",
+        "name": "Noir 86% Extra intense",
+        "brand": "Côte d'Or",
+        "category": "Lanches comida,Lanches doces,Cacau e derivados,Confeitaria,Chocolates,Chocolates amargos",
+        "image_url": "https://images.openfoodfacts.org/images/products/762/240/001/3935/front_fr.135.400.jpg"
+    },
+    {
+        "id": "3387390326574",
+        "name": "Céréales Cookie Crisp",
+        "brand": "Nestlé",
+        "category": "Alimentos e bebidas à base de plantas,Alimentos à base de plantas,Pequenos alomoços,Cereais e Batatas,Cereais e seus produtos,Cereias para pequeno-almoçco,Cereais de chocolate,en:Extruded cereals",
+        "image_url": "https://images.openfoodfacts.org/images/products/338/739/032/6574/front_fr.587.400.jpg"
+    },
+    {
+        "id": "7622210449313",
+        "name": "Prince Multicéréales Goût Chocolat Au Blé Complet",
+        "brand": "LU",
+        "category": "Snacks,Sweet snacks,Biscuits and cakes,Biscuits,Chocolate biscuits,Filled biscuits",
+        "image_url": "https://images.openfoodfacts.org/images/products/762/221/044/9313/front_fr.69.400.jpg"
+    },
+    {
+        "id": "8410376037784",
+        "name": "Sandwich Zero Sin Azúcares",
+        "brand": "Gullón",
+        "category": "Snacks, Sweet snacks, Biscuits and cakes, Biscuits and crackers, Biscuits, Chocolate biscuits, Filled biscuits, en:chocolate-sandwich-cookies",
+        "image_url": "https://images.openfoodfacts.org/images/products/841/037/603/7784/front_es.130.400.jpg"
+    },
+    {
+        "id": "7613035859098",
+        "name": "NESTLÉ DESSERT 70% Absolu 170g",
+        "brand": "Nestlé,Nestlé Dessert",
+        "category": "Snacks,Desserts,Sweet snacks,Cocoa and its products,Chocolates,Dark chocolates,Dark chocolate bar with more than 70% cocoa,Dark chocolate bars for cooking",
+        "image_url": "https://images.openfoodfacts.org/images/products/761/303/585/9098/front_en.79.400.jpg"
+    },
+    {
+        "id": "8410376026962",
+        "name": "Digestive Avena Choco",
+        "brand": "gullón",
+        "category": "Botanas,Snacks dulces,Galletas y pasteles,en:Biscuits and crackers,Galletas,Galletas de chocolate,Galletas de avena",
+        "image_url": "https://images.openfoodfacts.org/images/products/841/037/602/6962/front_en.138.400.jpg"
+    },
+    {
+        "id": "80761761",
+        "name": "Kinder bueno White",
+        "brand": "Kinder",
+        "category": "Candy chocolate bars",
+        "image_url": "https://images.openfoodfacts.org/images/products/000/008/076/1761/front_en.591.400.jpg"
+    },
+    {
+        "id": "5000168198514",
+        "name": "Sablés chocolat",
+        "brand": "McVitie's",
+        "category": "Snacks,Sweet snacks,Biscuits and cakes,Biscuits,Chocolate biscuits,Milk chocolate biscuits,Shortbread cookies,Digestives covered with chocolate,Shortbread cookie with chocolate",
+        "image_url": "https://images.openfoodfacts.org/images/products/500/016/819/8514/front_fr.158.400.jpg"
+    },
+    {
+        "id": "3178530407396",
+        "name": "Petit Cookies Pépites de chocolat",
+        "brand": "Bonne Maman",
+        "category": "Snacks,Sweet snacks,Biscuits and cakes,Biscuits,Chocolate biscuits,Drop cookies,Chocolate chip cookies",
+        "image_url": "https://images.openfoodfacts.org/images/products/317/853/040/7396/front_fr.127.400.jpg"
+    },
+    {
+        "id": "6111242102552",
+        "name": "Dessert gourmand choco",
+        "brand": "Jaouda",
+        "category": "Dairies, Fermented foods, Desserts, Fermented milk products, Dairy desserts, Fermented dairy desserts, Yogurts, Chocolate desserts, Stirred yogurts, Vanilla yogurt, Caramel yogurts, Stirred vanilla yogurt drinks",
+        "image_url": "https://images.openfoodfacts.org/images/products/611/124/210/2552/front_en.47.400.jpg"
+    },
+    {
+        "id": "7613035898646",
+        "name": "NESTLÉ DESSERT Corsé 200g",
+        "brand": "Nestlé,Nestlé Dessert",
+        "category": "Snacks,Sweet snacks,Cocoa and its products,Chocolates,Dark chocolates,Dark chocolate bars for cooking, Confiseries, Confiseries chocolatées, Aides culinaires, Aides culinaires conservables",
+        "image_url": "https://images.openfoodfacts.org/images/products/761/303/589/8646/front_en.100.400.jpg"
+    },
+    {
+        "id": "6111017045329",
+        "name": "NAPOLITAIN",
+        "brand": "Aiguebelle",
+        "category": "Snacks,Sweet snacks,Cocoa and its products,Chocolates,Dark chocolates,Dark chocolate bar",
+        "image_url": "https://images.openfoodfacts.org/images/products/611/101/704/5329/front_fr.3.400.jpg"
+    },
+    {
+        "id": "8410510012196",
+        "name": "Chocolat Noir 92% cacao",
+        "brand": "Dark Excellente",
+        "category": "Snacks,Sweet snacks,Cocoa and its products,Chocolates,Dark chocolates",
+        "image_url": "https://images.openfoodfacts.org/images/products/841/051/001/2196/front_fr.3.400.jpg"
+    },
+    {
+        "id": "8410510012202",
+        "name": null,
+        "brand": "Dark Excelente",
+        "category": "Snacks, Sweet snacks, Cocoa and its products, Chocolates, Dark chocolates, Dark chocolate bar",
+        "image_url": "https://images.openfoodfacts.org/images/products/841/051/001/2202/front_en.3.400.jpg"
+    },
+    {
+        "id": "3175681039599",
+        "name": "Biscuit fondant choco noir sans sucres ajoutés",
+        "brand": "Gerblé",
+        "category": "Snacks,Sweet snacks,Biscuits and cakes,Biscuits and crackers,Biscuits,Chocolate biscuits,Dark chocolate biscuits,Biscuit with a chocolate bar covering,Biscuit with a dark chocolate bar covering",
+        "image_url": "https://images.openfoodfacts.org/images/products/317/568/103/9599/front_fr.136.400.jpg"
+    },
+    {
+        "id": "7622210724519",
+        "name": "Chocolat noir Bio 70%",
+        "brand": "Côte d'Or,Mondelez International",
+        "category": "Snacks,Sweet snacks,Cocoa and its products,Chocolates,Dark chocolates,Dark chocolate bar with more than 70% cocoa",
+        "image_url": "https://images.openfoodfacts.org/images/products/762/221/072/4519/front_fr.165.400.jpg"
+    },
+    {
+        "id": "8480000095367",
+        "name": "Muesli con quinoa, chía y chocolate negro",
+        "brand": "Hacendado",
+        "category": "Plant-based foods and beverages,Plant-based foods,Breakfasts,Cereals and potatoes,Cereals and their products,Breakfast cereals,Chocolate cereals,Mueslis,Mueslis with chocolate",
+        "image_url": "https://images.openfoodfacts.org/images/products/848/000/009/5367/front_es.90.400.jpg"
+    },
+    {
+        "id": null,
+        "name": "Milk chocolate with honey & almond nougat",
+        "brand": "Toblerone",
+        "category": "Botanas,Snacks dulces,Cacao y sus productos,Dulces,Dulces de chocolate,Chocolates,Chocolates con leche,Chocolates con almendras,en:Flavoured chocolates,en:Flavoured milk chocolates,Barra de chocolate con leche y nougat,en:Swiss chocolates",
+        "image_url": "https://images.openfoodfacts.org/images/products/761/450/001/0013/front_en.337.400.jpg"
+    },
+    {
+        "id": "7613039490266",
+        "name": "Nesquik",
+        "brand": "Nestlé",
+        "category": "Beverages and beverages preparations,Beverages,Cocoa and its products,Beverage preparations,Cocoa and chocolate powders,Instant beverages,Cocoa powders,Cocoa powder for beverages with sugar fortified with vitamins,Instant chocolate powders",
+        "image_url": "https://images.openfoodfacts.org/images/products/761/303/949/0266/front_en.146.400.jpg"
+    },
+    {
+        "id": "6111031005095",
+        "name": "",
+        "brand": "Bimo",
+        "category": "Snacks, Sweet snacks, Biscuits and cakes, Biscuits, Chocolate biscuits, en:filled-biscuits",
+        "image_url": "https://images.openfoodfacts.org/images/products/611/103/100/5095/front_en.25.400.jpg"
+    },
+    {
+        "id": "7622210450029",
+        "name": "Prince -  Goût Lait -  Choco Au Blé Compet",
+        "brand": "LU",
+        "category": "Snacks,Sweet snacks,Biscuits and cakes,Biscuits,Chocolate biscuits,Filled biscuits",
+        "image_url": "https://images.openfoodfacts.org/images/products/762/221/045/0029/front_fr.75.400.jpg"
+    },
+    {
+        "id": "7622210995100",
+        "name": "Noir amandes entières",
+        "brand": "Côte d'or,Mondelez",
+        "category": "Snacks,Sweet snacks,Cocoa and its products,Chocolates,Dark chocolates,Chocolates with almonds,Dark chocolates with almonds",
+        "image_url": "https://images.openfoodfacts.org/images/products/762/221/099/5100/front_fr.102.400.jpg"
+    },
+    {
+        "id": "8445291604117",
+        "name": "NESQUIK Moins de Sucres Poudre Cacaotée Boîte 350g",
+        "brand": "Nestlé, Nesquik",
+        "category": "Cocoa and its products, Cocoa and chocolate powders, en:instant-beverages, Chocolats en poudre",
+        "image_url": "https://images.openfoodfacts.org/images/products/844/529/160/4117/front_en.3.400.jpg"
+    },
+    {
+        "id": "5900617002983",
+        "name": "Granola chocolate / pieces of chocolate",
+        "brand": "Sante, Nutrition sante",
+        "category": "Żywność i napoje na bazie roślin,Żywność na bazie roślin,Produkty śniadaniowe,Zboża i ziemniaki,Zboża i produkty zbożowe,Płatki śniadaniowe,en:Chocolate cereals,Musli,Musli czekoladowe",
+        "image_url": "https://images.openfoodfacts.org/images/products/590/061/700/2983/front_en.66.400.jpg"
+    },
+    {
+        "id": "8410376059373",
+        "name": "Gullon ostya Kakaó 60g",
+        "brand": "Gullón",
+        "category": "Snacks, Sweet snacks, Biscuits and cakes, Biscuits, Chocolate biscuits, Wafers, Stuffed wafers, Chocolate stuffed wafers",
+        "image_url": "https://images.openfoodfacts.org/images/products/841/037/605/9373/front_en.51.400.jpg"
+    },
+    {
+        "id": "5410081200551",
+        "name": "L'original lait",
+        "brand": "Côte d’or,Mondelez",
+        "category": "Snacks,Sweet snacks,Cocoa and its products,Chocolates,Milk chocolates",
+        "image_url": "https://images.openfoodfacts.org/images/products/541/008/120/0551/front_fr.95.400.jpg"
+    },
+    {
+        "id": "3478820005654",
+        "name": "Pâte à tartiner Noir cacaopasta imp",
+        "brand": "Jardin bio, Jardin biologique, Léa Nature",
+        "category": "Breakfasts,Spreads,Sweet spreads,fr:Pâtes à tartiner,Chocolate spreads",
+        "image_url": "https://images.openfoodfacts.org/images/products/347/882/000/5654/front_fr.147.400.jpg"
+    },
+    {
+        "id": "7613038954226",
+        "name": "NESTLE DESSERT Noir Bio 170g",
+        "brand": "Nestlé,Nestle dessert",
+        "category": "Snacks,Desserts,Sweet snacks,Cocoa and its products,Chocolates,Dark chocolates,Dark chocolate bars for cooking",
+        "image_url": "https://images.openfoodfacts.org/images/products/761/303/895/4226/front_fr.224.400.jpg"
+    },
+    {
+        "id": "20005832",
+        "name": "Dark Chocolate",
+        "brand": "Fin Carré",
+        "category": "Snacks,Sweet snacks,Cocoa and its products,Chocolates,Dark chocolates",
+        "image_url": "https://images.openfoodfacts.org/images/products/000/002/000/5832/front_en.253.400.jpg"
+    },
+    {
+        "id": "3175680012937",
+        "name": "Biscuit chocolat noir",
+        "brand": "Gerblé",
+        "category": "Snacks,Sweet snacks,Biscuits and cakes,Biscuits and crackers,Biscuits,Chocolate biscuits,Dark chocolate biscuits,Biscuit with a chocolate bar covering,Biscuit with a dark chocolate bar covering",
+        "image_url": "https://images.openfoodfacts.org/images/products/317/568/001/2937/front_fr.89.400.jpg"
+    },
+    {
+        "id": "5000159492737",
+        "name": "M&M's peanut",
+        "brand": "Mars Wrigley",
+        "category": "Snacks,Sweet snacks,Cocoa and its products,Confectioneries,Chocolate candies,Bonbons,Chocolate covered nuts and fruits,Bonbons de chocolat,Cacahuètes au chocolat,Cacao et dérivés,Confiseries,Confiseries chocolatées,Fruits à coques enrobés de chocolat,Snacks sucrés",
+        "image_url": "https://images.openfoodfacts.org/images/products/500/015/949/2737/front_en.89.400.jpg"
+    },
+    {
+        "id": "4056489369134",
+        "name": "Biscuits Germe de Blé et Pépites de Chocolat",
+        "brand": "Lidl,Sondey",
+        "category": "Snacks,Sweet snacks,Frozen foods,Biscuits and cakes,Biscuits,Chocolate biscuits",
+        "image_url": "https://images.openfoodfacts.org/images/products/405/648/936/9134/front_fr.105.400.jpg"
+    },
+    {
+        "id": "3023290035801",
+        "name": "Le Petit Pot de Crème au Chocolat",
+        "brand": "Nestlé, La Laitière",
+        "category": "Dairies,Desserts,Dairy desserts,Entremets - mousses and creamy puddings,Chocolate desserts,Creamy puddings,Chocolate creamy puddings,Custard puddings,Chocolate custard puddings,Refrigerated chocolate creamy puddings,fr:Crèmes dessert chocolat noir",
+        "image_url": "https://images.openfoodfacts.org/images/products/302/329/003/5801/front_fr.17.400.jpg"
+    },
+    {
+        "id": "4056489366461",
+        "name": "Chocolate Negro 85% Cacao",
+        "brand": "fin CARRÉ",
+        "category": "Botanas,Snacks dulces,Cacao y sus productos,Chocolates,Chocolates negros,en:Dark chocolate bar with more than 70% cocoa",
+        "image_url": "https://images.openfoodfacts.org/images/products/405/648/936/6461/front_en.41.400.jpg"
+    }
+]
